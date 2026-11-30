@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" width="600" height="150" role="img" aria-labelledby="t">
+  <title id="t">A pixel-art robot face next to a terminal line that types: beep boop, committing changes, opening a pull request, leaving a comment, awaiting instructions.</title>
+  <style>
+    text { font: 24px ui-monospace, SFMono-Regular, "Cascadia Mono", Menlo, Consolas, monospace; fill: #e6edf3; }
+    .prompt { fill: #7faf33; }
+    .bob { animation: bob 1.8s step-end infinite; }
+    .smile { transform-box: fill-box; transform-origin: center; animation: blink 4.6s infinite; }
+    .ear-l { animation: beep 2.4s step-end infinite; }
+    .ear-r { animation: beep 2.4s step-end -1.2s infinite; }
+    .cursor { animation: cursor 1s step-end infinite; }
+    @keyframes bob { 0% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 94%, 98% { transform: scaleY(0.12); } }
+    @keyframes beep { 0% { fill: #b5e05a; } 14% { fill: #7faf33; } }
+    @keyframes cursor { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes show { 0% { opacity: 1; } 20.00% { opacity: 0; } }
+    .line0 { opacity: 1; animation: show 18.0s step-end 0.0s infinite; }
+    .cover0 { transform: translateX(129.6px); animation: type0 18.0s 0.0s infinite; }
+    @keyframes type0 {
+      0% { transform: translateX(0); animation-timing-function: steps(9, end); }
+      6.00% { transform: translateX(129.6px); animation-timing-function: linear; }
+      16.00% { transform: translateX(129.6px); animation-timing-function: steps(9, end); }
+      18.80% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    .line1 { opacity: 0; animation: show 18.0s step-end -14.4s infinite; }
+    .cover1 { transform: translateX(259.2px); animation: type1 18.0s -14.4s infinite; }
+    @keyframes type1 {
+      0% { transform: translateX(0); animation-timing-function: steps(18, end); }
+      6.00% { transform: translateX(259.2px); animation-timing-function: linear; }
+      16.00% { transform: translateX(259.2px); animation-timing-function: steps(18, end); }
+      18.80% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    .line2 { opacity: 0; animation: show 18.0s step-end -10.8s infinite; }
+    .cover2 { transform: translateX(316.8px); animation: type2 18.0s -10.8s infinite; }
+    @keyframes type2 {
+      0% { transform: translateX(0); animation-timing-function: steps(22, end); }
+      6.00% { transform: translateX(316.8px); animation-timing-function: linear; }
+      16.00% { transform: translateX(316.8px); animation-timing-function: steps(22, end); }
+      18.80% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    .line3 { opacity: 0; animation: show 18.0s step-end -7.2s infinite; }
+    .cover3 { transform: translateX(244.8px); animation: type3 18.0s -7.2s infinite; }
+    @keyframes type3 {
+      0% { transform: translateX(0); animation-timing-function: steps(17, end); }
+      6.00% { transform: translateX(244.8px); animation-timing-function: linear; }
+      16.00% { transform: translateX(244.8px); animation-timing-function: steps(17, end); }
+      18.80% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    .line4 { opacity: 0; animation: show 18.0s step-end -3.6s infinite; }
+    .cover4 { transform: translateX(302.4px); animation: type4 18.0s -3.6s infinite; }
+    @keyframes type4 {
+      0% { transform: translateX(0); animation-timing-function: steps(21, end); }
+      6.00% { transform: translateX(302.4px); animation-timing-function: linear; }
+      16.00% { transform: translateX(302.4px); animation-timing-function: steps(21, end); }
+      18.80% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="screen"><rect x="190" y="44" width="398" height="62"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="599" height="149" rx="10" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- The robot, traced from the account's avatar. -->
+  <g transform="translate(38 27)">
+    <g class="bob">
+      <g transform="scale(0.36) translate(-36 -78)" shape-rendering="crispEdges">
+        <g fill="#7faf33">
+          <rect x="119" y="78" width="182" height="28"/>
+          <rect x="89" y="106" width="243" height="26"/>
+          <rect x="67" y="132" width="286" height="164"/>
+          <rect x="89" y="296" width="243" height="27"/>
+          <rect x="119" y="323" width="182" height="24"/>
+          <rect class="ear-l" x="36" y="174" width="31" height="73"/>
+          <rect class="ear-r" x="353" y="174" width="31" height="73"/>
+        </g>
+        <rect x="89" y="158" width="243" height="106" fill="#000"/>
+        <g class="smile" fill="#fff">
+          <rect x="140" y="174" width="29" height="30"/>
+          <rect x="252" y="174" width="28" height="30"/>
+          <rect x="140" y="204" width="46" height="18"/>
+          <rect x="235" y="204" width="45" height="18"/>
+          <rect x="157" y="222" width="106" height="19"/>
+          <rect x="174" y="241" width="72" height="12"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g clip-path="url(#screen)">
+    <text class="prompt" x="196" y="84">&gt;</text>
+    <g class="line0">
+      <text x="226" y="84" textLength="129.6" lengthAdjust="spacing">beep boop</text>
+      <g class="cover0">
+        <rect x="226" y="58" width="600" height="36" fill="#0d1117"/>
+        <rect class="cursor" x="228" y="62" width="11.4" height="26" fill="#7faf33"/>
+      </g>
+    </g>
+    <g class="line1">
+      <text x="226" y="84" textLength="259.2" lengthAdjust="spacing">committing changes</text>
+      <g class="cover1">
+        <rect x="226" y="58" width="600" height="36" fill="#0d1117"/>
+        <rect class="cursor" x="228" y="62" width="11.4" height="26" fill="#7faf33"/>
+      </g>
+    </g>
+    <g class="line2">
+      <text x="226" y="84" textLength="316.8" lengthAdjust="spacing">opening a pull request</text>
+      <g class="cover2">
+        <rect x="226" y="58" width="600" height="36" fill="#0d1117"/>
+        <rect class="cursor" x="228" y="62" width="11.4" height="26" fill="#7faf33"/>
+      </g>
+    </g>
+    <g class="line3">
+      <text x="226" y="84" textLength="244.8" lengthAdjust="spacing">leaving a comment</text>
+      <g class="cover3">
+        <rect x="226" y="58" width="600" height="36" fill="#0d1117"/>
+        <rect class="cursor" x="228" y="62" width="11.4" height="26" fill="#7faf33"/>
+      </g>
+    </g>
+    <g class="line4">
+      <text x="226" y="84" textLength="302.4" lengthAdjust="spacing">awaiting instructions</text>
+      <g class="cover4">
+        <rect x="226" y="58" width="600" height="36" fill="#0d1117"/>
+        <rect class="cursor" x="228" y="62" width="11.4" height="26" fill="#7faf33"/>
+      </g>
+    </g>
+  </g>
+</svg>
